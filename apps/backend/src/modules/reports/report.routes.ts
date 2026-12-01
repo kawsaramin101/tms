@@ -38,7 +38,7 @@ router.get("/programme-final", getFinalProgrammeReportController);
 
 // for testing purposes only
 // Programme and budget creation endpoints
-router.post("/programmes", createProgrammeController);
+router.post("/programme", createProgrammeController);
 
-router.post("/budgets", createBudgetController);
+router.post("/budget", createBudgetController);
 export default router;
